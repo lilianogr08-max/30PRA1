@@ -1,0 +1,77 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background:
+        linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+        url("img/fundo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    overflow-x: hidden; /* Garantir que não haja barra de rolagem lateral */
+}
+
+/* Custom colors */
+.text-purple {
+    color: #6c2bd9 !important;
+}
+
+.hero h2 {
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Glassmorphism para os cards */
+.card {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+header {
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav a {
+    color: #aaa;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #6c2bd9 !important;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+/* Ajuste fino para a galeria */
+#galeria img {
+    transition: transform 0.3s ease;
+}
+
+#galeria img:hover {
+    transform: scale(1.03);
+}
+
+/* Custom button color matching the original design */
+.btn-primary {
+    background-color: #6c2bd9 !important;
+    border-color: #6c2bd9 !important;
+}
+
+.btn-primary:hover {
+    background-color: #5a23b5 !important;
+    border-color: #5a23b5 !important;
+}
+
+/* Footer styling */
+footer {
+    background: rgba(0,0,0,0.9);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
